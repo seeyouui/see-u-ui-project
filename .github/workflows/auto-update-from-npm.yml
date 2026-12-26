@@ -45,13 +45,13 @@ jobs:
       - name: Install latest version
         if: steps.compare.outputs.need_update == 'yes'
         run: |
-          npm install see-u-ui@latest
+          npm install --save-exact --package-lock-only --ignore-scripts see-u-ui@latest
 
       - name: Commit & Push Changes
         if: steps.compare.outputs.need_update == 'yes'
         run: |
           git config user.name "github-actions"
           git config user.email "actions@github.com"
-          git add .
+          git add package.json package-lock.json
           git commit -m "chore: update see-u-ui to latest version" || true
           git push

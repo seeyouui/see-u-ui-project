@@ -2,10 +2,15 @@
 	"easycom": {
 		"autoscan": true,
 		"custom": {
+			"^see-layout-item$": "see-u-ui/src/components/see-layout/see-layout-item.vue",
+			"^see-grid-item$": "see-u-ui/src/components/see-grid/see-grid-item.vue",
+			"^see-collapse-item$": "see-u-ui/src/components/see-collapse/see-collapse-item.vue",
+			"^see-goods-action-icon$": "see-u-ui/src/components/see-goods-action/see-goods-action-icon.vue",
+			"^see-goods-action-button$": "see-u-ui/src/components/see-goods-action/see-goods-action-button.vue",
 			"^see-(.*)": "see-u-ui/src/components/see-$1/see-$1.vue"
 		}
 	},
-	"pages": [ //pages数组中第一项表示应用启动页，参考：https://uniapp.dcloud.io/collocation/pages
+	"pages": [
 		{
 			"path": "pages/index/index",
 			"style": {
