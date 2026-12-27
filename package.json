@@ -1,6 +1,9 @@
 {
   "name": "see-u-ui-project",
   "private": true,
+  "scripts": {
+    "check": "node scripts/check-easycom.mjs"
+  },
   "dependencies": {
     "see-u-ui": "1.3.3"
   }

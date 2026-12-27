@@ -2,6 +2,8 @@
 
 [SeeYouUI](https://seeuui.cn/) 的 uni-app Vue 3 示例项目。用 Git 克隆或下载模板后，在项目目录运行 `npm ci`，再用 HBuilderX 打开项目，选择运行到浏览器或微信开发者工具。请安装 SCSS 编译插件。
 
+安装后用 Node.js 18.17 或更高版本运行 `npm run check`。这条命令会逐个检查已安装组件的 easycom 路径，包括写在父组件目录中的子组件，并核对全局主题只引入一次。
+
 ## 依赖和主题
 
 - `package-lock.json` 锁定可复现的 npm 版本。升级时运行 `npm install --save-exact see-u-ui@latest`，检查 H5 和小程序构建后提交两个包清单。`node_modules/` 由安装生成。
@@ -11,4 +13,4 @@
 
 ## 验证本地候选包
 
-在 [npm 构建仓库](https://github.com/seeyouui/see-u-ui-npm) 运行 `pnpm pack`。在本模板内运行 `npm install --no-save --package-lock=false ./path/to/see-u-ui.tgz`（替换为实际路径），即可试用候选包。完成后运行 `npm ci` 恢复锁定版本。
+在 [npm 构建仓库](https://github.com/seeyouui/see-u-ui-npm) 运行 `pnpm pack`。在本模板内运行 `npm install --no-save --package-lock=false ./path/to/see-u-ui.tgz`（替换为实际路径），即可试用候选包。再次运行 `npm run check`，输出中的版本和组件数应对应本地包。完成后运行 `npm ci` 恢复锁定版本。
